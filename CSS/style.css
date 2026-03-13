@@ -1,0 +1,310 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: "Roboto";
+}
+
+/* SECTION HEADER */
+nav{
+    background: linear-gradient(to right,#FF8700 ,#7524AF);
+    display: flex;
+    justify-content: space-around;
+    size: adjust 16px;;
+    box-shadow:3px 5px 20px rgba(0,0,0,0.1);
+    padding-top: 20px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    padding: 30px; 
+    gap: 30px;
+    justify-content: center; 
+}
+nav ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: rgb(241, 129, 48);
+}
+.btn{
+    background-color: #7524AF;
+    padding: 15px ;
+    color: white;
+    border-radius: 10px;   
+}
+.btn:hover{
+    color: rgb(11, 11, 115);
+}
+/* SECTION  HERO */
+.hero{
+    background: linear-gradient(to right,#FF8700 ,#7524AF);
+    height: 90vh; /*la taille de l'ecran*/
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: white;   
+}
+.btn-hero{
+    background: linear-gradient(to right,#7524AF,#FF8700);
+    padding: 15px ;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;  
+}
+h1{
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+p{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.logo img
+{
+width: 70px;
+margin-left: 25px;   
+}
+/* SECTION POURQUOI NOUS */
+.pourquoi{
+    text-align:center;
+    color:#7524AF;
+    padding:60px 20px;
+    background-image:url('../IMAGES/Bg.jpg');
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+
+.intro{
+    max-width:900px;
+    margin:auto;
+    margin-bottom:40px;
+}
+
+/* CONTENEUR FLEXBOX */
+.contenu-pourquoi{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+}
+
+/* IMAGE */
+.img{
+    width:400px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    max-width:100%;
+    height:auto;
+}
+
+.img img{
+    width:100%;
+    border-radius:13px;
+}
+
+/* TEXTE */
+.text{
+    width:350px;
+    background:#FF8700;
+    color:white;
+    padding:20px;
+    text-align:left;
+    border-radius:13px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.text h2{
+    background:#7524AF;
+    padding:10px;
+    border-radius:5px;
+}
+
+.text p{
+    font-size:15px;
+    line-height:1.6;
+    margin-top:15px;
+}
+/* SECTION ACTUALITE */
+.actualite{
+    text-align: center;
+}
+.cont-actu{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+.cart{
+    width: 340px;
+    transition:0.3s;
+    padding: 90px 20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+   
+}
+.cart img{
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    border: 4px solid #7524AF;
+    
+}
+.cart p{
+
+padding:20px;
+font-size:14px;
+line-height:1.6;
+color:#1a3b6b;
+
+}
+.cart:hover{
+color: #FF8700;
+transform:translateY(-10px);
+
+}
+/* SECTION ILS NOUS EN FAIT CONFIANCE  */
+.nous{
+    height: 50vh;
+}
+.nous-ils{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    margin-top: 15px;
+    
+}
+.part{
+    width: 200px;
+    transition: 0.2s;
+    padding: 15px;
+}
+.nous h2{
+    margin-top: 30px;
+    text-align: center;
+}
+.part:hover{
+    opacity:1;
+    transform:scale(1.1);
+}
+/* FOOTER */
+.footer{
+    background: linear-gradient(to right,#FF8700 ,#7524AF);
+    color:white;
+    padding:60px 20px;
+}
+.contenair{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.foot-col ul{
+    list-style: none;
+    text-align: left;
+}
+#Contact{
+    text-align: left;
+}
+
+.foot-bottom{
+    margin-top: 30px;
+    align-items: flex-start;
+}
+/* LE RESPONSIVE SUR TABLETTE */
+@media (max-width:992px){
+
+nav{
+flex-direction:column;
+align-items:center;
+}
+
+nav ul{
+flex-direction:column;
+gap:15px;
+}
+
+.hero{
+height:auto;
+padding:60px 20px;
+}
+
+h1{
+font-size:32px;
+}
+
+.contenu-pourquoi{
+flex-direction:column;
+text-align:center;
+}
+
+.img{
+width:80%;
+}
+
+.text{
+width:80%;
+}
+
+.cont-actu{
+flex-wrap:wrap;
+}
+
+.cart{
+width:300px;
+}
+
+.nous-ils{
+flex-wrap:wrap;
+gap:20px;
+}
+
+.part{
+width:150px;
+}
+
+}
+
+/* LE RESPONSIVE SUR TELEPHONE */
+@media (max-width:600px){
+
+h1{
+font-size:26px;
+}
+
+p{
+font-size:16px;
+}
+
+nav ul{
+padding:15px;
+}
+
+.hero{
+padding:50px 20px;
+}
+
+.img{
+width:100%;
+}
+
+.text{
+width:100%;
+}
+
+.cart{
+width:100%;
+}
+
+.part{
+width:120px;
+}
+
+.contenair{
+flex-direction:column;
+gap:30px;
+}
+
+}
